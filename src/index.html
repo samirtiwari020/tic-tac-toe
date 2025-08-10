@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-gray-600 to-gray-900 flex justify-center items-center min-h-screen p-4">
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full max-w-5xl justify-center items-center ">
+
+    <!-- Game Grid -->
+    <div id="gamebox" class="w-full max-w-sm aspect-square grid grid-cols-3 grid-rows-3 gap-1 bg-black">
+      <!-- 9 Boxes -->
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+      <div  class="box bg-gray-600 hover:bg-gray-700 text-[9vw] cursor-pointer flex justify-center items-center text-white"></div>
+    </div>
+
+    <!-- Game Info -->
+    <div id="gameinfo" class="flex flex-col justify-center items-start text-white px-4">
+      <h2 class="text-3xl font-bold mb-4">Welcome to Tic Tac Toe</h2>
+      <div class="flex items-center">
+        <div>
+          <p class="text-lg font-medium mb-6">Turn for <span id="player" class="font-bold text-purple-300">X</span></p>
+          <button id="reset"
+            class="bg-purple-500 hover:bg-purple-600 text-white font-semibold px-6 py-2 rounded-lg transition-all duration-200">
+            Reset
+          </button>
+          
+        </div>
+        <div class="mx-4 flex flex-col items-center">
+          <img id="giffy" src="images/excited.gif" class="h-28 hidden">
+          <span id="winner" class="mt-2 text-lg font-semibold text-purple-300 animate-bounce hidden">X won</span>
+        </div>
+      </div>
+    
+    </div>
+    <button class="ml-4 " id="volume"><img id="volumeIcon" class="h-10 hover:h-11 fixed" src="images/volume.png" alt=""></button>
+    
+    
+  </div>
+  
+  
+  
+  <script src="scr.js"></script>
+
+
+</body>
+</html>
